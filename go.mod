@@ -1,6 +1,6 @@
 module github.com/mpapenbr/iracelog-cli
 
-go 1.27.0
+go 1.27
 
 require (
 	buf.build/gen/go/mpapenbr/iracelog/grpc/go v1.6.2-20251019125030-8cb75f92a51d.1
