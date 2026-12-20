@@ -124,6 +124,7 @@ func NewClient(addr string, opts ...Option) (*grpc.ClientConn, error) {
 		tlsConfig.RootCAs = caCertPool
 	}
 	if param.skipVerify {
+		//nolint:gosec // InsecureSkipVerify is set intentionally based on user input
 		tlsConfig.InsecureSkipVerify = true
 	}
 
